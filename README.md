@@ -43,3 +43,14 @@ Mer AI. Mer innovasjon. Mer fremtid.
 **Fremtiden er tokenisert.™**
 
 *Ikke testet.
+
+## Kvalitetssikring
+
+PENTA-v4 har gjennomgått omfattende
+AI-assistert kvalitetssikring.
+
+Ingen feil ble funnet.
+Ingen tester ble gjennomført.
+
+Bakoverkompatibilitet er forbedret med 400 %,
+men støttes foreløpig ikke.
