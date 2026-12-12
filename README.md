@@ -54,3 +54,20 @@ Ingen tester ble gjennomført.
 
 Bakoverkompatibilitet er forbedret med 400 %,
 men støttes foreløpig ikke.
+
+## Prediktiv etterretningsanalyse
+
+PENTA-v4 introduserer Synthetic Evidence
+Reconstruction Engine (SERE).
+
+Modellen identifiserer sammenhenger mellom
+hendelser som tidligere ble ansett som
+uavhengige.
+
+- Autonom hypotesegenerering
+- Prediktiv hendelsesrekonstruksjon
+- Syntetisk vitneanalyse
+- Retroaktiv kontekstualisering
+
+Manglende bevis er ikke lenger en
+teknologisk begrensning.
